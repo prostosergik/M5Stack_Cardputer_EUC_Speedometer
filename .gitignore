@@ -1,0 +1,5 @@
+# Build artifacts produced by the Arduino IDE
+/build/
+
+# macOS metadata
+.DS_Store
